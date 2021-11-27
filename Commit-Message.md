@@ -8,7 +8,7 @@
 - **🎨 style**: 코드 형식, 정렬, 주석 등의 변경, eg; 세미콜론 추가 - 제품 코드 수정 발생, 하지만 동작에 영향을 주는 변경은 없음
 - **♻️ refactor**: 코드 리펙토링, eg. renaming a variable - 제품코드 수정 발생
 - **🧪 test**: 테스트 코드 추가, 삭제, 변경 등 - 제품 코드 수정 없음. 테스트 코드에 관련된 모든 변경에 해당
-- **config**: npm 모듈 설치 등
+- **🔧 config**: npm 모듈 설치 등
 - **etc**: 위에 해당하지 않는 모든 변경, eg. 빌드 스크립트 수정, 패키지 배포 설정 변경 - 코드 수정 없음
 
 ## Commit Message Example
@@ -22,105 +22,12 @@
 ## Commit Message Emoji
 |타입|이모지|이모지 코드|코드 수정 여부|코드 동작에 영향|설명|
 |------|---|---|------|---|---|
-|Initial Commit|:sparkles: feat: #issuenumber 기능 구현 내용|✨ feat: #issuenumber 기능 구현 내용|
-| feat |:sparkles: feat: #1 CommonInput 컴포넌트 구현|✨ feat: #1 CommonInput 컴포넌트 구현|
-| feat |:sparkles: feat: #1 CommonInput 컴포넌트 구현|✨ feat: #1 CommonInput 컴포넌트 구현|
-| feat |:sparkles: feat: #1 CommonInput 컴포넌트 구현|✨ feat: #1 CommonInput 컴포넌트 구현|
-| feat |:sparkles: feat: #1 CommonInput 컴포넌트 구현|✨ feat: #1 CommonInput 컴포넌트 구현|
-
-Initial Commit
-
-🎉
-
-:tada:
-
-X
-
-X
-
-프로젝트 초기 설정
-
-feat
-
-✨
-
-:sparkles:
-
-O
-
-O
-
-기능 추가, 삭제, 변경
-
-fix
-
-🚑
-
-:ambulance:
-
-O
-
-O
-
-버그 수정
-
-docs
-
-📚
-
-:books:
-
-X
-
-X
-
-문서 추가, 삭제, 변경
-
-style
-
-🎨
-
-:art:
-
-O
-
-X
-
-코드 컨벤션 수정 (코드 형식, 정렬, 주석, 세미콜론 등 동작에 영향을 주는 변경은 없는 경우)
-
-repactor
-
-♻️
-
-:recycle:
-
-O
-
-O
-
-파일구조 변경, 코드 리팩토리
-
-test
-
-🧪
-
-:test_tube:
-
-X
-
-X
-
-테스트 코드 관련 기능 추가, 삭제, 변경, 리팩토리
-
-config
-
-🔧
-
-:wrench:
-
-X
-
-X
-
-의존성 모듈 등, 기타 설정
-
+|Initial Commit|`:tada:`|3|4|5|6|
+| feat |`:sparkles:`|3|4|5|6|
+| style |2|3|4|5|6|
+| fix ||3|4|5|6|
+| docs |`:books:`|3|4|5|6|
+| style |`:art:`|3|4|5|6|
+| repactor |`:recycle:`|3|4|5|6|
+| test |`:test_tube:`|3|4|5|6|
+| config |`:wrench:`|3|4|5|6|
