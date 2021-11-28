@@ -1,4 +1,4 @@
-## Pull Request 작성법 📝
+# 📝 Pull Request 작성법
 
 ## Label
 - **✨ feat**: 기능 추가, 삭제, 변경 - 제품 코드 수정 발생
