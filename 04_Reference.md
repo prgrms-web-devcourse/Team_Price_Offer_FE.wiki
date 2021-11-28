@@ -1,4 +1,4 @@
-## 테크 레퍼런스
+## 💻 테크 레퍼런스
 - [React 전용 로드맵](https://roadmap.sh/react)
 - [리액트 setState 제대로 사용하기 영상](https://www.youtube.com/watch?v=hSdVDBPTT0U)
 - [context API 관련 영상](https://www.youtube.com/watch?v=sqz45pnvJHg)
@@ -7,10 +7,10 @@
 - [React PropTypes와 함께 하는 타입 검사 – React](https://ko.reactjs.org/docs/typechecking-with-proptypes.html)
 - [React PropTypes Object 문제 해결](https://zereight.tistory.com/787)
 
-## 기획 레퍼런스
+## 🔎 기획 레퍼런스
 - [기획과 비슷한 레퍼런스 사이트 (그레일드)](https://www.grailed.com/)
 
-## 디자인 레퍼런스
+## 👩‍🎨 디자인 레퍼런스
 ### 레이아웃
 - https://www.pinterest.co.kr/pin/142848619421362068/
 - https://www.behance.net/gallery/113708023/Service-for-selection-of-furniture-Furnitex?tracking_source=search_projects_recommended%7Cshop
