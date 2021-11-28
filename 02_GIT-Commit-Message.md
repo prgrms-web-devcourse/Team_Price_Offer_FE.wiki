@@ -1,4 +1,4 @@
-## 📝 Commit Message를 작성하는 법
+## 🔏 Commit Message를 작성하는 법
 유형들이 복합적으로 포함되어 있을 경우, 되도록 커밋을 분리한다. 분리가 어려운 경우 위 순서상 상위 항목의 유형으로 작성한다. (eg. 기능과 테스트가 모두 포함된 경우 기능으로 작성)
 
 - **✨ feat**: 기능 추가, 삭제, 변경 - 제품 코드 수정 발생
@@ -19,7 +19,7 @@
 |예시|:sparkles: feat: #1 CommonInput 컴포넌트 구현|✨ feat: #1 CommonInput 컴포넌트 구현|
 
 
-## 😊 Commit Message Emoji
+## 📝 Commit Message Emoji
 |타입|이모지|이모지 코드|코드 수정 여부|코드 동작에 영향|설명|
 |------|---|---|------|---|---|
 |Initial Commit| 🎉 |`:tada:`|X|X|프로젝트 초기 설정|
