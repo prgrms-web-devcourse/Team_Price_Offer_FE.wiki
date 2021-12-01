@@ -1,5 +1,8 @@
-## 📁 Directory
-- 디렉토리명은 `Camel Case`로 생성한다.
+
+
+
+
+
 
 ```bash
 ├── pages
@@ -15,6 +18,9 @@
         └── BaseButton
             └── index.jsx
 ``` 
+
+## 📁 Directory
+- 디렉토리명은 `Camel Case`로 생성한다.
 
 |구분|컨벤션|예시|
 |------|---|---|
