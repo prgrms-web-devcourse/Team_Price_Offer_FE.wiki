@@ -3,7 +3,7 @@
 
 
 
-
+## 📁 Architecture
 ```bash
 ├── pages
 │   ├── HomePage.jsx
