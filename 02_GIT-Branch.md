@@ -3,6 +3,9 @@
 - `dev`: 배포 전, 모든 feature 브랜치 병합 및 테스트용도의 브랜치
 - `feature/#issuenumber_issuetitle`: github issue 넘버로 기능 구현
 
+    > 예시: `feature/#3_ButtonComponent`
+
+
 ## ⚙️ 브랜치는 이렇게 관리해요!
 1. `dev` 브랜치 `pull`
 2. `dev`에서 issue명으로 브랜치 생성 및 `checkout`
