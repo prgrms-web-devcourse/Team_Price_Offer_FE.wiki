@@ -9,6 +9,7 @@
 - **♻️ refactor**: 코드 리펙토링, eg. renaming a variable - 제품코드 수정 발생
 - **🧪 test**: 테스트 코드 추가, 삭제, 변경 등 - 제품 코드 수정 없음. 테스트 코드에 관련된 모든 변경에 해당
 - **🔧 config**: npm 모듈 설치 등
+- **🌱 chore**: 패키지 매니저 설정할 경우 등
 - **etc**: 위에 해당하지 않는 모든 변경, eg. 빌드 스크립트 수정, 패키지 배포 설정 변경 - 코드 수정 없음
 
 ## ✍️ Commit Message Example
@@ -31,3 +32,4 @@
 | repactor | ♻️|`:recycle:`|O|O|파일구조 변경, 코드 리팩토리|
 | test | 🧪|`:test_tube:`|X|X|테스트 코드 관련 기능 추가, 삭제, 변경, 리팩토리|
 | config | 🔧|`:wrench:`|X|X|의존성 모듈 등, 기타 설정|
+| chore | 🌱|`:seedling:`|X|X| 설정 변경, 잡다한 업무 |
